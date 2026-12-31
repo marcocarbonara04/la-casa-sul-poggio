@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T20:39:40Z",
+  "updatedAt": "2026-12-31T02:21:41Z",
   "source": "airbnb",
   "blockedRanges": [
     {
-      "start": "2026-12-30",
+      "start": "2026-12-31",
       "end": "2027-01-07"
     },
     {
